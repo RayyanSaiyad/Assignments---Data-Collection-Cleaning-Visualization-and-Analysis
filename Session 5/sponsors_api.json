@@ -1,0 +1,125 @@
+{
+    "status": "ok",
+    "data": [
+        {
+            "sponsor": "BrightTech",
+            "amount_inr": 10000,
+            "contact": {
+                "city": "Ahmedabad",
+                "tier": "Gold"
+            }
+        },
+        {
+            "sponsor": "Nova Foods",
+            "amount_inr": 20000,
+            "contact": {
+                "city": "Surat",
+                "tier": "Silver"
+            }
+        },
+        {
+            "sponsor": "Urban Motors",
+            "amount_inr": 30000,
+            "contact": {
+                "city": "Vadodara",
+                "tier": "Bronze"
+            }
+        },
+        {
+            "sponsor": "Skyline Finance",
+            "amount_inr": 40000,
+            "contact": {
+                "city": "Rajkot",
+                "tier": "Gold"
+            }
+        },
+        {
+            "sponsor": "Green Earth",
+            "amount_inr": 50000,
+            "contact": {
+                "city": "Gandhinagar",
+                "tier": "Silver"
+            }
+        },
+        {
+            "sponsor": "Pixel Works",
+            "amount_inr": 60000,
+            "contact": {
+                "city": "Ahmedabad",
+                "tier": "Bronze"
+            }
+        },
+        {
+            "sponsor": "Royal Textiles",
+            "amount_inr": 70000,
+            "contact": {
+                "city": "Surat",
+                "tier": "Gold"
+            }
+        },
+        {
+            "sponsor": "Future Labs",
+            "amount_inr": 80000,
+            "contact": {
+                "city": "Vadodara",
+                "tier": "Silver"
+            }
+        },
+        {
+            "sponsor": "Metro Energy",
+            "amount_inr": 90000,
+            "contact": {
+                "city": "Rajkot",
+                "tier": "Bronze"
+            }
+        },
+        {
+            "sponsor": "Blue Ocean",
+            "amount_inr": 100000,
+            "contact": {
+                "city": "Gandhinagar",
+                "tier": "Gold"
+            }
+        },
+        {
+            "sponsor": "Smart Solutions",
+            "amount_inr": 110000,
+            "contact": {
+                "city": "Ahmedabad",
+                "tier": "Silver"
+            }
+        },
+        {
+            "sponsor": "Golden Harvest",
+            "amount_inr": 120000,
+            "contact": {
+                "city": "Surat",
+                "tier": "Bronze"
+            }
+        },
+        {
+            "sponsor": "Apex Systems",
+            "amount_inr": 130000,
+            "contact": {
+                "city": "Vadodara",
+                "tier": "Gold"
+            }
+        },
+        {
+            "sponsor": "Silverline Media",
+            "amount_inr": 140000,
+            "contact": {
+                "city": "Rajkot",
+                "tier": "Silver"
+            }
+        },
+        {
+            "sponsor": "Unity Group",
+            "amount_inr": 150000,
+            "contact": {
+                "city": "Gandhinagar",
+                "tier": "Bronze"
+            }
+        }
+    ]
+}

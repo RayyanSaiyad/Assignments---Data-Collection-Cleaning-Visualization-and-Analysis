@@ -1,0 +1,401 @@
+reg_id,student_id,event,college,ticket_inr,paid,venue,day,budget_inr
+1,S001,Gaming,Riverdale University,500,No,Sports Arena,2,18000
+2,S002,Music,Pioneer Institute,500,No,Open Air Stage,3,12000
+3,S003,Quiz,Hillview University,500,Yes,Seminar Hall,2,10000
+4,S004,Music,North Valley College,100,Yes,Open Air Stage,3,12000
+5,S005,Music,Pioneer Institute,400,No,Open Air Stage,3,12000
+6,S006,Coding,Hillview University,300,Yes,Computer Lab,1,20000
+7,S007,Quiz,Sunrise College,300,No,Seminar Hall,2,10000
+8,S008,Quiz,Pioneer Institute,500,Yes,Seminar Hall,2,10000
+9,S009,Quiz,North Valley College,250,Yes,Seminar Hall,2,10000
+10,S010,Music,Hillview University,350,Yes,Open Air Stage,3,12000
+11,S011,Gaming,Hillview University,150,Yes,Sports Arena,2,18000
+12,S012,Quiz,Hillview University,350,No,Seminar Hall,2,10000
+13,S013,Music,Sunrise College,150,No,Open Air Stage,3,12000
+14,S014,Coding,Pioneer Institute,350,No,Computer Lab,1,20000
+15,S015,Gaming,Sunrise College,400,Yes,Sports Arena,2,18000
+16,S016,Coding,Greenfield Institute,100,No,Computer Lab,1,20000
+17,S017,Gaming,Greenfield Institute,100,No,Sports Arena,2,18000
+18,S018,Music,Pioneer Institute,500,No,Open Air Stage,3,12000
+19,S019,Dance,Sunrise College,50,Yes,Main Auditorium,1,15000
+20,S020,Gaming,North Valley College,450,Yes,Sports Arena,2,18000
+21,S021,Coding,Hillview University,100,Yes,Computer Lab,1,20000
+22,S022,Music,Hillview University,100,No,Open Air Stage,3,12000
+23,S023,Gaming,Pioneer Institute,200,No,Sports Arena,2,18000
+24,S024,Dance,Greenfield Institute,200,No,Main Auditorium,1,15000
+25,S025,Dance,Greenfield Institute,50,Yes,Main Auditorium,1,15000
+26,S026,Quiz,Hillview University,450,Yes,Seminar Hall,2,10000
+27,S027,Quiz,Pioneer Institute,250,No,Seminar Hall,2,10000
+28,S028,Coding,Sunrise College,200,Yes,Computer Lab,1,20000
+29,S029,Gaming,Greenfield Institute,250,Yes,Sports Arena,2,18000
+30,S030,Gaming,Sunrise College,0,Yes,Sports Arena,2,18000
+31,S031,Quiz,Greenfield Institute,200,Yes,Seminar Hall,2,10000
+32,S032,Gaming,Greenfield Institute,400,No,Sports Arena,2,18000
+33,S033,Gaming,Riverdale University,450,Yes,Sports Arena,2,18000
+34,S034,Dance,Greenfield Institute,50,Yes,Main Auditorium,1,15000
+35,S035,Quiz,North Valley College,0,Yes,Seminar Hall,2,10000
+36,S036,Music,Pioneer Institute,450,Yes,Open Air Stage,3,12000
+37,S037,Quiz,Pioneer Institute,500,No,Seminar Hall,2,10000
+38,S038,Music,Sunrise College,400,No,Open Air Stage,3,12000
+39,S039,Dance,Greenfield Institute,450,Yes,Main Auditorium,1,15000
+40,S040,Coding,North Valley College,400,Yes,Computer Lab,1,20000
+41,S041,Gaming,Sunrise College,400,Yes,Sports Arena,2,18000
+42,S042,Dance,Riverdale University,250,Yes,Main Auditorium,1,15000
+43,S043,Gaming,Sunrise College,350,Yes,Sports Arena,2,18000
+44,S044,Coding,Sunrise College,500,Yes,Computer Lab,1,20000
+45,S045,Coding,Greenfield Institute,0,No,Computer Lab,1,20000
+46,S046,Dance,Riverdale University,450,Yes,Main Auditorium,1,15000
+47,S047,Coding,Sunrise College,150,No,Computer Lab,1,20000
+48,S048,Music,North Valley College,0,No,Open Air Stage,3,12000
+49,S049,Coding,North Valley College,350,Yes,Computer Lab,1,20000
+50,S050,Gaming,Pioneer Institute,0,No,Sports Arena,2,18000
+51,S051,Gaming,Riverdale University,100,No,Sports Arena,2,18000
+52,S052,Gaming,Riverdale University,150,No,Sports Arena,2,18000
+53,S053,Gaming,Pioneer Institute,350,No,Sports Arena,2,18000
+54,S054,Music,Sunrise College,250,No,Open Air Stage,3,12000
+55,S055,Quiz,Riverdale University,450,No,Seminar Hall,2,10000
+56,S056,Dance,North Valley College,300,Yes,Main Auditorium,1,15000
+57,S057,Gaming,North Valley College,350,No,Sports Arena,2,18000
+58,S058,Coding,Greenfield Institute,50,No,Computer Lab,1,20000
+59,S059,Gaming,Riverdale University,450,No,Sports Arena,2,18000
+60,S060,Coding,Sunrise College,500,Yes,Computer Lab,1,20000
+61,S061,Coding,Pioneer Institute,350,No,Computer Lab,1,20000
+62,S062,Gaming,Pioneer Institute,100,Yes,Sports Arena,2,18000
+63,S063,Music,Sunrise College,300,No,Open Air Stage,3,12000
+64,S064,Coding,Hillview University,100,Yes,Computer Lab,1,20000
+65,S065,Coding,Greenfield Institute,300,Yes,Computer Lab,1,20000
+66,S066,Gaming,Pioneer Institute,500,No,Sports Arena,2,18000
+67,S067,Coding,Riverdale University,50,No,Computer Lab,1,20000
+68,S068,Coding,Greenfield Institute,450,Yes,Computer Lab,1,20000
+69,S069,Gaming,Riverdale University,250,No,Sports Arena,2,18000
+70,S070,Gaming,North Valley College,100,Yes,Sports Arena,2,18000
+71,S071,Dance,Greenfield Institute,100,Yes,Main Auditorium,1,15000
+72,S072,Music,Pioneer Institute,400,Yes,Open Air Stage,3,12000
+73,S073,Music,Greenfield Institute,300,Yes,Open Air Stage,3,12000
+74,S074,Coding,Greenfield Institute,200,Yes,Computer Lab,1,20000
+75,S075,Music,Greenfield Institute,450,No,Open Air Stage,3,12000
+76,S076,Coding,Hillview University,300,Yes,Computer Lab,1,20000
+77,S077,Dance,Greenfield Institute,400,Yes,Main Auditorium,1,15000
+78,S078,Gaming,Riverdale University,0,No,Sports Arena,2,18000
+79,S079,Gaming,North Valley College,300,Yes,Sports Arena,2,18000
+80,S080,Gaming,Sunrise College,250,No,Sports Arena,2,18000
+81,S081,Music,Greenfield Institute,450,No,Open Air Stage,3,12000
+82,S082,Dance,Pioneer Institute,400,No,Main Auditorium,1,15000
+83,S083,Music,Greenfield Institute,0,Yes,Open Air Stage,3,12000
+84,S084,Music,Pioneer Institute,150,Yes,Open Air Stage,3,12000
+85,S085,Dance,Riverdale University,400,Yes,Main Auditorium,1,15000
+86,S086,Dance,Pioneer Institute,150,No,Main Auditorium,1,15000
+87,S087,Dance,Sunrise College,450,Yes,Main Auditorium,1,15000
+88,S088,Dance,North Valley College,100,No,Main Auditorium,1,15000
+89,S089,Gaming,Pioneer Institute,400,Yes,Sports Arena,2,18000
+90,S090,Quiz,Pioneer Institute,50,No,Seminar Hall,2,10000
+91,S091,Quiz,North Valley College,150,Yes,Seminar Hall,2,10000
+92,S092,Dance,Sunrise College,250,Yes,Main Auditorium,1,15000
+93,S093,Quiz,Greenfield Institute,50,Yes,Seminar Hall,2,10000
+94,S094,Quiz,Pioneer Institute,350,No,Seminar Hall,2,10000
+95,S095,Dance,North Valley College,350,No,Main Auditorium,1,15000
+96,S096,Quiz,Riverdale University,0,Yes,Seminar Hall,2,10000
+97,S097,Music,North Valley College,100,Yes,Open Air Stage,3,12000
+98,S098,Coding,Riverdale University,450,No,Computer Lab,1,20000
+99,S099,Coding,Sunrise College,400,No,Computer Lab,1,20000
+100,S100,Dance,Greenfield Institute,200,No,Main Auditorium,1,15000
+101,S101,Gaming,North Valley College,250,Yes,Sports Arena,2,18000
+102,S102,Dance,Hillview University,150,No,Main Auditorium,1,15000
+103,S103,Gaming,Pioneer Institute,450,Yes,Sports Arena,2,18000
+104,S104,Coding,Sunrise College,50,No,Computer Lab,1,20000
+105,S105,Dance,North Valley College,500,Yes,Main Auditorium,1,15000
+106,S106,Music,Pioneer Institute,350,No,Open Air Stage,3,12000
+107,S107,Quiz,North Valley College,500,No,Seminar Hall,2,10000
+108,S108,Gaming,Riverdale University,250,No,Sports Arena,2,18000
+109,S109,Quiz,North Valley College,200,No,Seminar Hall,2,10000
+110,S110,Quiz,Hillview University,400,No,Seminar Hall,2,10000
+111,S111,Dance,North Valley College,0,Yes,Main Auditorium,1,15000
+112,S112,Quiz,North Valley College,200,No,Seminar Hall,2,10000
+113,S113,Music,Hillview University,250,No,Open Air Stage,3,12000
+114,S114,Quiz,Sunrise College,200,No,Seminar Hall,2,10000
+115,S115,Dance,North Valley College,250,Yes,Main Auditorium,1,15000
+116,S116,Music,Hillview University,250,No,Open Air Stage,3,12000
+117,S117,Coding,Pioneer Institute,300,Yes,Computer Lab,1,20000
+118,S118,Quiz,Riverdale University,150,No,Seminar Hall,2,10000
+119,S119,Dance,Riverdale University,500,No,Main Auditorium,1,15000
+120,S120,Coding,North Valley College,350,Yes,Computer Lab,1,20000
+121,S121,Coding,Sunrise College,300,No,Computer Lab,1,20000
+122,S122,Gaming,Sunrise College,400,Yes,Sports Arena,2,18000
+123,S123,Music,Pioneer Institute,300,Yes,Open Air Stage,3,12000
+124,S124,Quiz,North Valley College,100,No,Seminar Hall,2,10000
+125,S125,Dance,Riverdale University,100,Yes,Main Auditorium,1,15000
+126,S126,Gaming,Sunrise College,350,No,Sports Arena,2,18000
+127,S127,Music,North Valley College,200,No,Open Air Stage,3,12000
+128,S128,Gaming,Sunrise College,150,Yes,Sports Arena,2,18000
+129,S129,Music,Hillview University,350,Yes,Open Air Stage,3,12000
+130,S130,Music,Sunrise College,250,Yes,Open Air Stage,3,12000
+131,S131,Quiz,Riverdale University,50,Yes,Seminar Hall,2,10000
+132,S132,Music,Greenfield Institute,150,No,Open Air Stage,3,12000
+133,S133,Gaming,Pioneer Institute,500,No,Sports Arena,2,18000
+134,S134,Music,Pioneer Institute,150,Yes,Open Air Stage,3,12000
+135,S135,Quiz,Riverdale University,250,No,Seminar Hall,2,10000
+136,S136,Quiz,Sunrise College,250,No,Seminar Hall,2,10000
+137,S137,Gaming,North Valley College,0,No,Sports Arena,2,18000
+138,S138,Coding,Sunrise College,350,No,Computer Lab,1,20000
+139,S139,Coding,Riverdale University,250,Yes,Computer Lab,1,20000
+140,S140,Music,Pioneer Institute,100,Yes,Open Air Stage,3,12000
+141,S141,Dance,Sunrise College,400,No,Main Auditorium,1,15000
+142,S142,Music,Pioneer Institute,50,Yes,Open Air Stage,3,12000
+143,S143,Gaming,North Valley College,500,Yes,Sports Arena,2,18000
+144,S144,Gaming,Pioneer Institute,350,Yes,Sports Arena,2,18000
+145,S145,Gaming,Pioneer Institute,450,No,Sports Arena,2,18000
+146,S146,Gaming,Greenfield Institute,100,No,Sports Arena,2,18000
+147,S147,Gaming,Greenfield Institute,200,No,Sports Arena,2,18000
+148,S148,Quiz,Hillview University,250,Yes,Seminar Hall,2,10000
+149,S149,Coding,Greenfield Institute,450,No,Computer Lab,1,20000
+150,S150,Gaming,Pioneer Institute,250,No,Sports Arena,2,18000
+151,S151,Dance,Riverdale University,150,Yes,Main Auditorium,1,15000
+152,S152,Dance,Pioneer Institute,100,No,Main Auditorium,1,15000
+153,S153,Dance,Riverdale University,150,No,Main Auditorium,1,15000
+154,S154,Dance,Riverdale University,0,Yes,Main Auditorium,1,15000
+155,S155,Quiz,Greenfield Institute,150,Yes,Seminar Hall,2,10000
+156,S156,Dance,Sunrise College,0,Yes,Main Auditorium,1,15000
+157,S157,Gaming,North Valley College,0,No,Sports Arena,2,18000
+158,S158,Music,Greenfield Institute,450,No,Open Air Stage,3,12000
+159,S159,Dance,Greenfield Institute,250,No,Main Auditorium,1,15000
+160,S160,Quiz,Sunrise College,200,Yes,Seminar Hall,2,10000
+161,S161,Quiz,North Valley College,500,Yes,Seminar Hall,2,10000
+162,S162,Dance,Pioneer Institute,150,No,Main Auditorium,1,15000
+163,S163,Music,Hillview University,500,No,Open Air Stage,3,12000
+164,S164,Dance,Hillview University,100,Yes,Main Auditorium,1,15000
+165,S165,Quiz,Pioneer Institute,0,Yes,Seminar Hall,2,10000
+166,S166,Coding,Greenfield Institute,250,Yes,Computer Lab,1,20000
+167,S167,Gaming,North Valley College,50,Yes,Sports Arena,2,18000
+168,S168,Quiz,Greenfield Institute,350,No,Seminar Hall,2,10000
+169,S169,Dance,Riverdale University,450,Yes,Main Auditorium,1,15000
+170,S170,Gaming,Greenfield Institute,200,No,Sports Arena,2,18000
+171,S171,Dance,Greenfield Institute,300,No,Main Auditorium,1,15000
+172,S172,Dance,Pioneer Institute,450,No,Main Auditorium,1,15000
+173,S173,Coding,Pioneer Institute,50,Yes,Computer Lab,1,20000
+174,S174,Gaming,Pioneer Institute,350,Yes,Sports Arena,2,18000
+175,S175,Gaming,Hillview University,50,Yes,Sports Arena,2,18000
+176,S176,Coding,Riverdale University,150,Yes,Computer Lab,1,20000
+177,S177,Quiz,Pioneer Institute,0,No,Seminar Hall,2,10000
+178,S178,Dance,North Valley College,200,Yes,Main Auditorium,1,15000
+179,S179,Music,Hillview University,400,Yes,Open Air Stage,3,12000
+180,S180,Dance,Sunrise College,0,No,Main Auditorium,1,15000
+181,S181,Dance,North Valley College,400,Yes,Main Auditorium,1,15000
+182,S182,Quiz,North Valley College,500,No,Seminar Hall,2,10000
+183,S183,Dance,Pioneer Institute,350,No,Main Auditorium,1,15000
+184,S184,Coding,Sunrise College,250,No,Computer Lab,1,20000
+185,S185,Coding,Sunrise College,300,No,Computer Lab,1,20000
+186,S186,Gaming,Hillview University,100,No,Sports Arena,2,18000
+187,S187,Music,Sunrise College,0,No,Open Air Stage,3,12000
+188,S188,Dance,Riverdale University,200,No,Main Auditorium,1,15000
+189,S189,Dance,Pioneer Institute,50,No,Main Auditorium,1,15000
+190,S190,Quiz,Sunrise College,200,Yes,Seminar Hall,2,10000
+191,S191,Coding,Hillview University,350,Yes,Computer Lab,1,20000
+192,S192,Music,Riverdale University,500,Yes,Open Air Stage,3,12000
+193,S193,Gaming,Greenfield Institute,400,Yes,Sports Arena,2,18000
+194,S194,Coding,Greenfield Institute,50,No,Computer Lab,1,20000
+195,S195,Gaming,Riverdale University,100,Yes,Sports Arena,2,18000
+196,S196,Quiz,Hillview University,100,No,Seminar Hall,2,10000
+197,S197,Quiz,Riverdale University,0,Yes,Seminar Hall,2,10000
+198,S198,Dance,Pioneer Institute,350,Yes,Main Auditorium,1,15000
+199,S199,Music,Pioneer Institute,250,Yes,Open Air Stage,3,12000
+200,S200,Gaming,Greenfield Institute,350,No,Sports Arena,2,18000
+201,S201,Coding,Sunrise College,500,Yes,Computer Lab,1,20000
+202,S202,Quiz,Hillview University,400,No,Seminar Hall,2,10000
+203,S203,Dance,Greenfield Institute,200,No,Main Auditorium,1,15000
+204,S204,Dance,Sunrise College,100,Yes,Main Auditorium,1,15000
+205,S205,Gaming,Sunrise College,200,Yes,Sports Arena,2,18000
+206,S206,Quiz,Pioneer Institute,200,Yes,Seminar Hall,2,10000
+207,S207,Music,North Valley College,200,No,Open Air Stage,3,12000
+208,S208,Quiz,North Valley College,100,Yes,Seminar Hall,2,10000
+209,S209,Gaming,Riverdale University,500,No,Sports Arena,2,18000
+210,S210,Gaming,Pioneer Institute,450,No,Sports Arena,2,18000
+211,S211,Quiz,Sunrise College,150,Yes,Seminar Hall,2,10000
+212,S212,Gaming,Hillview University,400,Yes,Sports Arena,2,18000
+213,S213,Quiz,North Valley College,450,No,Seminar Hall,2,10000
+214,S214,Coding,Sunrise College,400,No,Computer Lab,1,20000
+215,S215,Quiz,North Valley College,50,No,Seminar Hall,2,10000
+216,S216,Quiz,North Valley College,350,Yes,Seminar Hall,2,10000
+217,S217,Gaming,North Valley College,350,No,Sports Arena,2,18000
+218,S218,Gaming,Hillview University,300,Yes,Sports Arena,2,18000
+219,S219,Dance,Pioneer Institute,350,No,Main Auditorium,1,15000
+220,S220,Dance,Hillview University,100,No,Main Auditorium,1,15000
+221,S221,Coding,Greenfield Institute,250,Yes,Computer Lab,1,20000
+222,S222,Dance,Sunrise College,0,No,Main Auditorium,1,15000
+223,S223,Quiz,Pioneer Institute,300,Yes,Seminar Hall,2,10000
+224,S224,Gaming,Pioneer Institute,0,Yes,Sports Arena,2,18000
+225,S225,Dance,Pioneer Institute,400,No,Main Auditorium,1,15000
+226,S226,Dance,Pioneer Institute,0,Yes,Main Auditorium,1,15000
+227,S227,Coding,Hillview University,0,Yes,Computer Lab,1,20000
+228,S228,Coding,Pioneer Institute,300,No,Computer Lab,1,20000
+229,S229,Quiz,Riverdale University,50,Yes,Seminar Hall,2,10000
+230,S230,Gaming,Sunrise College,200,Yes,Sports Arena,2,18000
+231,S231,Coding,Pioneer Institute,350,Yes,Computer Lab,1,20000
+232,S232,Dance,Sunrise College,350,No,Main Auditorium,1,15000
+233,S233,Gaming,Riverdale University,100,Yes,Sports Arena,2,18000
+234,S234,Gaming,Riverdale University,300,No,Sports Arena,2,18000
+235,S235,Dance,Sunrise College,100,No,Main Auditorium,1,15000
+236,S236,Coding,North Valley College,250,Yes,Computer Lab,1,20000
+237,S237,Dance,Greenfield Institute,250,Yes,Main Auditorium,1,15000
+238,S238,Gaming,North Valley College,100,Yes,Sports Arena,2,18000
+239,S239,Music,North Valley College,300,No,Open Air Stage,3,12000
+240,S240,Music,Hillview University,100,Yes,Open Air Stage,3,12000
+241,S241,Quiz,North Valley College,350,Yes,Seminar Hall,2,10000
+242,S242,Dance,Pioneer Institute,450,Yes,Main Auditorium,1,15000
+243,S243,Dance,Hillview University,150,Yes,Main Auditorium,1,15000
+244,S244,Quiz,Hillview University,0,Yes,Seminar Hall,2,10000
+245,S245,Quiz,Riverdale University,150,No,Seminar Hall,2,10000
+246,S246,Quiz,North Valley College,300,No,Seminar Hall,2,10000
+247,S247,Gaming,Riverdale University,500,Yes,Sports Arena,2,18000
+248,S248,Dance,Sunrise College,150,Yes,Main Auditorium,1,15000
+249,S249,Gaming,Greenfield Institute,250,Yes,Sports Arena,2,18000
+250,S250,Quiz,Hillview University,400,Yes,Seminar Hall,2,10000
+251,S251,Dance,Sunrise College,0,No,Main Auditorium,1,15000
+252,S252,Gaming,Sunrise College,200,Yes,Sports Arena,2,18000
+253,S253,Gaming,Pioneer Institute,500,No,Sports Arena,2,18000
+254,S254,Quiz,Greenfield Institute,300,No,Seminar Hall,2,10000
+255,S255,Dance,Sunrise College,0,Yes,Main Auditorium,1,15000
+256,S256,Quiz,Sunrise College,150,No,Seminar Hall,2,10000
+257,S257,Dance,Greenfield Institute,250,No,Main Auditorium,1,15000
+258,S258,Music,Greenfield Institute,50,No,Open Air Stage,3,12000
+259,S259,Coding,Sunrise College,450,No,Computer Lab,1,20000
+260,S260,Coding,Greenfield Institute,200,Yes,Computer Lab,1,20000
+261,S261,Coding,Sunrise College,500,Yes,Computer Lab,1,20000
+262,S262,Quiz,Sunrise College,450,No,Seminar Hall,2,10000
+263,S263,Music,Pioneer Institute,0,Yes,Open Air Stage,3,12000
+264,S264,Dance,North Valley College,250,Yes,Main Auditorium,1,15000
+265,S265,Gaming,Sunrise College,250,Yes,Sports Arena,2,18000
+266,S266,Dance,Riverdale University,150,Yes,Main Auditorium,1,15000
+267,S267,Gaming,Hillview University,350,Yes,Sports Arena,2,18000
+268,S268,Dance,North Valley College,150,No,Main Auditorium,1,15000
+269,S269,Music,North Valley College,350,Yes,Open Air Stage,3,12000
+270,S270,Gaming,North Valley College,350,Yes,Sports Arena,2,18000
+271,S271,Quiz,Pioneer Institute,200,Yes,Seminar Hall,2,10000
+272,S272,Dance,Sunrise College,150,Yes,Main Auditorium,1,15000
+273,S273,Dance,Pioneer Institute,50,No,Main Auditorium,1,15000
+274,S274,Gaming,Sunrise College,500,No,Sports Arena,2,18000
+275,S275,Quiz,Pioneer Institute,100,No,Seminar Hall,2,10000
+276,S276,Quiz,Pioneer Institute,100,No,Seminar Hall,2,10000
+277,S277,Music,Hillview University,150,Yes,Open Air Stage,3,12000
+278,S278,Quiz,Riverdale University,150,No,Seminar Hall,2,10000
+279,S279,Quiz,Pioneer Institute,450,Yes,Seminar Hall,2,10000
+280,S280,Quiz,Hillview University,500,Yes,Seminar Hall,2,10000
+281,S281,Coding,Greenfield Institute,500,Yes,Computer Lab,1,20000
+282,S282,Music,Riverdale University,200,Yes,Open Air Stage,3,12000
+283,S283,Dance,Pioneer Institute,150,Yes,Main Auditorium,1,15000
+284,S284,Gaming,North Valley College,500,No,Sports Arena,2,18000
+285,S285,Dance,Greenfield Institute,450,No,Main Auditorium,1,15000
+286,S286,Music,Greenfield Institute,350,No,Open Air Stage,3,12000
+287,S287,Gaming,Hillview University,250,No,Sports Arena,2,18000
+288,S288,Music,Greenfield Institute,250,Yes,Open Air Stage,3,12000
+289,S289,Quiz,Riverdale University,350,No,Seminar Hall,2,10000
+290,S290,Gaming,Pioneer Institute,300,Yes,Sports Arena,2,18000
+291,S291,Quiz,Pioneer Institute,450,No,Seminar Hall,2,10000
+292,S292,Dance,North Valley College,500,Yes,Main Auditorium,1,15000
+293,S293,Dance,Hillview University,450,Yes,Main Auditorium,1,15000
+294,S294,Gaming,North Valley College,350,No,Sports Arena,2,18000
+295,S295,Gaming,Greenfield Institute,50,Yes,Sports Arena,2,18000
+296,S296,Music,North Valley College,400,Yes,Open Air Stage,3,12000
+297,S297,Music,Riverdale University,0,No,Open Air Stage,3,12000
+298,S298,Quiz,Pioneer Institute,350,Yes,Seminar Hall,2,10000
+299,S299,Gaming,Greenfield Institute,500,No,Sports Arena,2,18000
+300,S300,Dance,North Valley College,150,No,Main Auditorium,1,15000
+301,S301,Music,Hillview University,150,No,Open Air Stage,3,12000
+302,S302,Music,Riverdale University,200,Yes,Open Air Stage,3,12000
+303,S303,Dance,Riverdale University,350,Yes,Main Auditorium,1,15000
+304,S304,Music,North Valley College,200,Yes,Open Air Stage,3,12000
+305,S305,Quiz,Pioneer Institute,350,No,Seminar Hall,2,10000
+306,S306,Gaming,North Valley College,450,Yes,Sports Arena,2,18000
+307,S307,Dance,Greenfield Institute,0,No,Main Auditorium,1,15000
+308,S308,Gaming,North Valley College,450,No,Sports Arena,2,18000
+309,S309,Music,Riverdale University,400,Yes,Open Air Stage,3,12000
+310,S310,Music,North Valley College,250,No,Open Air Stage,3,12000
+311,S311,Dance,Pioneer Institute,100,Yes,Main Auditorium,1,15000
+312,S312,Quiz,Hillview University,350,Yes,Seminar Hall,2,10000
+313,S313,Coding,Sunrise College,400,Yes,Computer Lab,1,20000
+314,S314,Dance,North Valley College,250,Yes,Main Auditorium,1,15000
+315,S315,Coding,Pioneer Institute,500,Yes,Computer Lab,1,20000
+316,S316,Coding,Pioneer Institute,300,No,Computer Lab,1,20000
+317,S317,Quiz,Hillview University,0,No,Seminar Hall,2,10000
+318,S318,Coding,Riverdale University,200,No,Computer Lab,1,20000
+319,S319,Coding,Pioneer Institute,200,Yes,Computer Lab,1,20000
+320,S320,Quiz,Pioneer Institute,450,Yes,Seminar Hall,2,10000
+321,S321,Coding,Pioneer Institute,150,Yes,Computer Lab,1,20000
+322,S322,Coding,Pioneer Institute,250,No,Computer Lab,1,20000
+323,S323,Coding,Greenfield Institute,300,Yes,Computer Lab,1,20000
+324,S324,Dance,Greenfield Institute,400,No,Main Auditorium,1,15000
+325,S325,Dance,Riverdale University,0,No,Main Auditorium,1,15000
+326,S326,Dance,North Valley College,250,Yes,Main Auditorium,1,15000
+327,S327,Quiz,Pioneer Institute,300,Yes,Seminar Hall,2,10000
+328,S328,Music,Hillview University,100,No,Open Air Stage,3,12000
+329,S329,Coding,North Valley College,350,Yes,Computer Lab,1,20000
+330,S330,Coding,Hillview University,200,No,Computer Lab,1,20000
+331,S331,Quiz,North Valley College,400,Yes,Seminar Hall,2,10000
+332,S332,Coding,Riverdale University,200,Yes,Computer Lab,1,20000
+333,S333,Dance,Pioneer Institute,400,No,Main Auditorium,1,15000
+334,S334,Music,Pioneer Institute,450,Yes,Open Air Stage,3,12000
+335,S335,Gaming,Sunrise College,150,No,Sports Arena,2,18000
+336,S336,Coding,Hillview University,400,Yes,Computer Lab,1,20000
+337,S337,Dance,North Valley College,200,No,Main Auditorium,1,15000
+338,S338,Gaming,North Valley College,450,No,Sports Arena,2,18000
+339,S339,Music,Greenfield Institute,400,Yes,Open Air Stage,3,12000
+340,S340,Gaming,Sunrise College,100,No,Sports Arena,2,18000
+341,S341,Dance,Greenfield Institute,150,Yes,Main Auditorium,1,15000
+342,S342,Gaming,Greenfield Institute,400,Yes,Sports Arena,2,18000
+343,S343,Quiz,Greenfield Institute,450,Yes,Seminar Hall,2,10000
+344,S344,Gaming,Hillview University,500,No,Sports Arena,2,18000
+345,S345,Coding,Hillview University,250,No,Computer Lab,1,20000
+346,S346,Coding,Riverdale University,50,Yes,Computer Lab,1,20000
+347,S347,Quiz,Riverdale University,300,Yes,Seminar Hall,2,10000
+348,S348,Dance,Greenfield Institute,50,No,Main Auditorium,1,15000
+349,S349,Coding,Sunrise College,500,Yes,Computer Lab,1,20000
+350,S350,Music,North Valley College,50,Yes,Open Air Stage,3,12000
+351,S351,Coding,Hillview University,500,No,Computer Lab,1,20000
+352,S352,Coding,Sunrise College,0,Yes,Computer Lab,1,20000
+353,S353,Dance,Pioneer Institute,500,No,Main Auditorium,1,15000
+354,S354,Gaming,Hillview University,500,Yes,Sports Arena,2,18000
+355,S355,Coding,Hillview University,500,No,Computer Lab,1,20000
+356,S356,Quiz,Riverdale University,100,Yes,Seminar Hall,2,10000
+357,S357,Gaming,North Valley College,250,Yes,Sports Arena,2,18000
+358,S358,Music,North Valley College,350,No,Open Air Stage,3,12000
+359,S359,Dance,Pioneer Institute,400,Yes,Main Auditorium,1,15000
+360,S360,Music,Pioneer Institute,300,No,Open Air Stage,3,12000
+361,S361,Gaming,Hillview University,150,Yes,Sports Arena,2,18000
+362,S362,Gaming,Greenfield Institute,250,No,Sports Arena,2,18000
+363,S363,Gaming,Riverdale University,200,No,Sports Arena,2,18000
+364,S364,Music,Riverdale University,350,No,Open Air Stage,3,12000
+365,S365,Gaming,Hillview University,0,No,Sports Arena,2,18000
+366,S366,Music,Sunrise College,0,Yes,Open Air Stage,3,12000
+367,S367,Gaming,Greenfield Institute,500,Yes,Sports Arena,2,18000
+368,S368,Quiz,Hillview University,250,No,Seminar Hall,2,10000
+369,S369,Gaming,Greenfield Institute,450,No,Sports Arena,2,18000
+370,S370,Music,Greenfield Institute,50,No,Open Air Stage,3,12000
+371,S371,Coding,Greenfield Institute,200,Yes,Computer Lab,1,20000
+372,S372,Gaming,Hillview University,0,Yes,Sports Arena,2,18000
+373,S373,Coding,Riverdale University,300,Yes,Computer Lab,1,20000
+374,S374,Quiz,Riverdale University,0,Yes,Seminar Hall,2,10000
+375,S375,Dance,Greenfield Institute,150,No,Main Auditorium,1,15000
+376,S376,Quiz,Sunrise College,400,No,Seminar Hall,2,10000
+377,S377,Gaming,North Valley College,0,No,Sports Arena,2,18000
+378,S378,Coding,Hillview University,150,Yes,Computer Lab,1,20000
+379,S379,Coding,North Valley College,250,Yes,Computer Lab,1,20000
+380,S380,Music,Sunrise College,250,Yes,Open Air Stage,3,12000
+381,S381,Coding,Hillview University,350,No,Computer Lab,1,20000
+382,S382,Music,Greenfield Institute,0,No,Open Air Stage,3,12000
+383,S383,Dance,Riverdale University,300,Yes,Main Auditorium,1,15000
+384,S384,Gaming,North Valley College,0,No,Sports Arena,2,18000
+385,S385,Music,Pioneer Institute,300,Yes,Open Air Stage,3,12000
+386,S386,Dance,Pioneer Institute,100,Yes,Main Auditorium,1,15000
+387,S387,Coding,Sunrise College,500,No,Computer Lab,1,20000
+388,S388,Coding,Greenfield Institute,350,Yes,Computer Lab,1,20000
+389,S389,Dance,North Valley College,100,No,Main Auditorium,1,15000
+390,S390,Coding,Greenfield Institute,0,Yes,Computer Lab,1,20000
+391,S391,Dance,North Valley College,350,No,Main Auditorium,1,15000
+392,S392,Music,Sunrise College,100,No,Open Air Stage,3,12000
+393,S393,Music,Sunrise College,50,No,Open Air Stage,3,12000
+394,S394,Dance,Pioneer Institute,0,Yes,Main Auditorium,1,15000
+395,S395,Music,Greenfield Institute,100,Yes,Open Air Stage,3,12000
+396,S396,Music,Hillview University,50,No,Open Air Stage,3,12000
+397,S397,Music,Pioneer Institute,50,No,Open Air Stage,3,12000
+398,S398,Quiz,Greenfield Institute,250,Yes,Seminar Hall,2,10000
+399,S399,Gaming,Pioneer Institute,0,Yes,Sports Arena,2,18000
+400,S400,Coding,Hillview University,50,Yes,Computer Lab,1,20000
